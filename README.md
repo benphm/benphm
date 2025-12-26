@@ -1,29 +1,28 @@
-BENPHM(1)                     GitHub Profile                     BENPHM(1)
+# benphm
 
-NAME
-    benphm - keeps software working
+> keeps software working
 
-DESCRIPTION
-    I write boring code.
-    Because boring code survives.
+## Description
+I write boring code.  
+Because boring code survives.
 
-    Fewer features.
-    Fewer bugs.
-    Fewer excuses.
+Fewer features.  
+Fewer bugs.  
+Fewer excuses.
 
-PHILOSOPHY
-    - Simple over clever
-    - Maintainable over impressive
-    - Code > hype
+## Philosophy
+- Simple over clever
+- Maintainable over impressive
+- Code over hype
 
-STATUS
-    Software works.
-    Until it doesn't.
-    Then it gets fixed.
+## Status
+Software works.  
+Until it doesn’t.  
+Then it gets fixed.
 
-AUTHOR
-    Ben Pham
+## Author
+Ben Pham
 
-EXIT STATUS
-    0   all good
-    1   bug found (expected)
+## Exit Status
+- `0` all good  
+- `1` bug found (expected)
