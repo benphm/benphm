@@ -1,16 +1,29 @@
-## Hi there 👋
+BENPHM(1)                     GitHub Profile                     BENPHM(1)
 
-<!--
-**benphm/benphm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+NAME
+    benphm - keeps software working
 
-Here are some ideas to get you started:
+DESCRIPTION
+    I write boring code.
+    Because boring code survives.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    Fewer features.
+    Fewer bugs.
+    Fewer excuses.
+
+PHILOSOPHY
+    - Simple over clever
+    - Maintainable over impressive
+    - Code > hype
+
+STATUS
+    Software works.
+    Until it doesn't.
+    Then it gets fixed.
+
+AUTHOR
+    Ben Pham
+
+EXIT STATUS
+    0   all good
+    1   bug found (expected)
